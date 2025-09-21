@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pembelian Asuransi Jiwa - AsuransiCO</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <img src="logo.png" alt="AsuransiCO Logo" class="logo-img" />
+      <div class="animated-container">
+        <h2 class="header-animated">
+          Silahkan isi data data yang diperlukan sesuai dengan diri anda
+        </h2>
+      </div>
+      <nav id="navBar"></nav>
+    </header>
+
+    <main class="beli-page">
+      <form id="formJiwa">
+        <label>Nama Lengkap (sesuai KTP)</label>
+        <input type="text" id="namaLengkap" required />
+
+        <label>Tanggal Lahir</label>
+        <input type="date" id="tanggalLahir" required />
+
+        <label>Besaran Pertanggungan</label>
+        <select id="pertanggungan" required>
+          <option value="">-- Pilih Besaran Pertanggungan --</option>
+          <option value="1000000000">Rp1.000.000.000</option>
+          <option value="2000000000">Rp2.000.000.000</option>
+          <option value="3500000000">Rp3.500.000.000</option>
+          <option value="5000000000">Rp5.000.000.000</option>
+          <option value="10000000000">Rp10.000.000.000</option>
+        </select>
+
+        <div id="resultJiwa" class="premi-output"></div>
+
+        <button type="button" id="hitungJiwa" class="btn">Lihat Premi</button>
+
+        <a
+          href="checkout.html"
+          id="checkoutJiwa"
+          class="btn"
+          style="display: none"
+          >Checkout</a
+        >
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 AsuransiCO</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

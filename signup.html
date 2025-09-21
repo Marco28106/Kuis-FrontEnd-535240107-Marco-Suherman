@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Marketplace Asuransi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="auth-body">
+    <div class="auth-container fade-in">
+      <h2>Sign Up</h2>
+      <form id="signupForm">
+        <input type="email" id="signupEmail" placeholder="Email" required />
+        <input
+          type="password"
+          id="signupPassword"
+          placeholder="Kata Sandi"
+          required
+        />
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Konfirmasi Kata Sandi"
+          required
+        />
+        <input
+          type="text"
+          id="fullName"
+          placeholder="Nama Lengkap"
+          required
+        />
+        <input type="text" id="phone" placeholder="Nomor HP" required />
+        <button type="submit">Daftar</button>
+        <p id="signupMessage" class="message"></p>
+        <p class="switch">
+          Sudah punya akun?
+          <a href="login.html">Login di sini</a>
+        </p>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

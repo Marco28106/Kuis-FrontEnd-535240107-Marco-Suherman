@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pembelian Asuransi Kesehatan - AsuransiCO</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <img src="logo.png" alt="AsuransiCO Logo" class="logo-img" />
+      <div class="animated-container">
+        <h2 class="header-animated">
+          Silahkan isi data data yang diperlukan sesuai dengan diri anda
+        </h2>
+      </div>
+      <nav id="navBar"></nav>
+    </header>
+
+    <main class="beli-page">
+      <form id="formKesehatan">
+        <label>Nama Lengkap (sesuai KTP)</label>
+        <input type="text" id="namaKtp" required />
+
+        <label>Tanggal Lahir</label>
+        <input type="date" id="tanggalLahir" required />
+
+        <label>Pekerjaan</label>
+        <input type="text" id="pekerjaan" required />
+
+        <label>Merokok?</label>
+        <select id="merokok" required>
+          <option value="">--Pilih--</option>
+          <option value="1">Ya</option>
+          <option value="0">Tidak</option>
+        </select>
+
+        <label>Riwayat Hipertensi?</label>
+        <select id="hipertensi" required>
+          <option value="">--Pilih--</option>
+          <option value="1">Ya</option>
+          <option value="0">Tidak</option>
+        </select>
+
+        <label>Diabetes?</label>
+        <select id="diabetes" required>
+          <option value="">--Pilih--</option>
+          <option value="1">Ya</option>
+          <option value="0">Tidak</option>
+        </select>
+
+        <div id="resultKesehatan" class="premi-output"></div>
+
+        <button type="button" id="hitungKesehatan" class="btn">
+          Lihat Premi
+        </button>
+
+        <a
+          href="checkout.html"
+          id="checkoutKesehatan"
+          class="btn"
+          style="display: none"
+          >Checkout</a
+        >
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 AsuransiCO</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

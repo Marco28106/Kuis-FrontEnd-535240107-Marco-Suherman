@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pembelian Asuransi Mobil - AsuransiCO</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <img src="logo.png" alt="AsuransiCO Logo" class="logo-img" />
+      <div class="animated-container">
+        <h2 class="header-animated">
+          Silahkan isi data data yang diperlukan sesuai dengan diri anda
+        </h2>
+      </div>
+      <nav id="navBar"></nav>
+    </header>
+
+    <main class="beli-page">
+      <form id="formMobil">
+        <label>Merk Mobil</label>
+        <input type="text" id="merk" required />
+
+        <label>Jenis Mobil</label>
+        <input type="text" id="jenis" required />
+
+        <label>Tahun Pembuatan</label>
+        <input type="number" id="tahun" min="1900" max="2025" required />
+
+        <label>Harga Mobil (Rp)</label>
+        <input type="number" id="harga" required />
+
+        <label>Nomor Plat Mobil</label>
+        <input type="text" id="plat" required />
+
+        <label>Nomor Mesin</label>
+        <input type="text" id="mesin" required />
+
+        <label>Nomor Rangka</label>
+        <input type="text" id="rangka" required />
+
+        <label>Nama Pemilik</label>
+        <input type="text" id="pemilik" required />
+
+        <fieldset>
+          <legend>Upload Foto Mobil</legend>
+          <div class="upload-grid">
+            <div class="upload-item">
+              <label for="foto-depan">Tampak Depan</label>
+              <input type="file" id="foto-depan" name="fotoDepan" required />
+            </div>
+            <div class="upload-item">
+              <label for="foto-belakang">Tampak Belakang</label>
+              <input
+                type="file"
+                id="foto-belakang"
+                name="fotoBelakang"
+                required
+              />
+            </div>
+            <div class="upload-item">
+              <label for="foto-kiri">Tampak Kiri</label>
+              <input type="file" id="foto-kiri" name="fotoKiri" required />
+            </div>
+            <div class="upload-item">
+              <label for="foto-kanan">Tampak Kanan</label>
+              <input type="file" id="foto-kanan" name="fotoKanan" required />
+            </div>
+            <div class="upload-item">
+              <label for="foto-dashboard">Dashboard</label>
+              <input
+                type="file"
+                id="foto-dashboard"
+                name="fotoDashboard"
+                required
+              />
+            </div>
+            <div class="upload-item">
+              <label for="foto-mesin">Mesin</label>
+              <input type="file" id="foto-mesin" name="fotoMesin" required />
+            </div>
+          </div>
+        </fieldset>
+
+        <div id="resultMobil" class="premi-output"></div>
+
+        <button type="button" id="hitungMobil" class="btn">Lihat Premi</button>
+
+        <a
+          href="checkout.html"
+          id="checkoutMobil"
+          class="btn"
+          style="display: none"
+          >Checkout</a
+        >
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 AsuransiCO</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

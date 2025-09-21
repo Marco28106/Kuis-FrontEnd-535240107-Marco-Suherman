@@ -1,0 +1,818 @@
+/* === FONT & RESET DASAR === */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f8f9fa;
+  color: #3e4145;
+  line-height: 1.6;
+}
+
+/* === HEADER === */
+header {
+  background: #2c3e50;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  height: 90px;
+}
+
+.logo-img {
+  position: absolute;
+  width: 200px;
+  top: 50%;
+  left: 40px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-left: -25px;
+}
+
+.logo-img:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+.animated-container {
+  width: 100%;
+  max-width: 600px;
+  overflow: hidden;
+  margin: 0 auto;
+  text-align: center;
+  height: 30px;
+}
+
+.header-animated {
+  color: #e9ecef;
+  opacity: 0.9;
+  font-weight: 400;
+  display: inline-block;
+  white-space: nowrap;
+  animation: slideMid 10s linear infinite;
+}
+
+@keyframes slideMid {
+  0% {
+    transform: translateX(120%);
+  }
+  100% {
+    transform: translateX(-120%);
+  }
+}
+
+#navBar a,
+#navBar button {
+  background: #3498db;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+#navBar a:hover,
+#navBar button:hover {
+  background: #ffffff;
+  color: #3498db;
+  border: 2px solid #3498db;
+  transform: scale(1.05);
+}
+
+/* === INDEX === */
+.hero {
+  padding-top: 30px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.hero h2 {
+  font-weight: 700;
+  color: #2c3e50;
+  max-width: 700px;
+  margin: 10px auto;
+}
+
+.products {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.products h3 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+  width: 300px;
+  border: 1px solid #e9ecef;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card i {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.card h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #6c757d;
+}
+
+.btn-detail {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #3498db;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+  margin-top: 25px;
+  border: 2px solid #3498db;
+}
+
+.btn-detail:hover {
+  background: #ffffff;
+  color: #3498db;
+  border: 2px solid #3498db;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+/* === FOOTER === */
+footer {
+  background: #2c3e50;
+  color: #adb5bd;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 60px;
+}
+
+/* === HALAMAN LOGIN & SIGNUP === */
+.auth-body {
+  background-color: #f8f9fa;
+  background-image: radial-gradient(
+      circle at 10% 20%,
+      rgba(52, 152, 219, 0.05),
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 90%,
+      rgba(44, 62, 80, 0.05),
+      transparent 50%
+    );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.auth-container h2 {
+  margin-bottom: 25px;
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.auth-container form input {
+  font-family: "Poppins", sans-serif;
+  width: 100%;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  border: 1px solid #ced4da;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.auth-container form input::placeholder {
+  color: #adb5bd;
+}
+
+.auth-container form input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+  outline: none;
+}
+
+.auth-container form button {
+  width: 100%;
+  padding: 14px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.auth-container form button:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+.switch {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+.switch a {
+  color: #3498db;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.switch a:hover {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+.message,
+.error,
+.success {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 600;
+}
+.error {
+  color: #e74c3c;
+}
+.success {
+  color: #2ecc71;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === HALAMAN DETAIL PRODUK === */
+.detail-page-header {
+  background: #2c3e50;
+  color: #ffffff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.detail-page-header h1 {
+  font-size: 1.8rem;
+}
+
+.detail-page-header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 50px;
+  border: 1px solid #ffffff;
+  transition: all 0.3s ease;
+}
+
+.detail-page-header nav a:hover {
+  background: #ffffff;
+  color: #2c3e50;
+}
+
+.detail-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.detail-page h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.detail-page p.intro {
+  font-size: 1.1rem;
+  color: #6c757d;
+  max-width: 600px;
+  margin: 0 auto 60px auto;
+}
+
+.detail-page .card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  text-align: left;
+}
+
+.detail-page .card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e9ecef;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.detail-page .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.detail-page .card h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #3498db;
+  margin-bottom: 10px;
+}
+
+.detail-page .card p {
+  font-size: 1rem;
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+.detail-page .card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+.detail-page .card ul li {
+  font-size: 1rem;
+  color: #3e4145;
+  margin-bottom: 12px;
+  padding-left: 30px;
+  position: relative;
+}
+
+.detail-page .card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #2ecc71;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.detail-page .btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 14px;
+  background: #3498db;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid #3498db;
+}
+
+.detail-page .btn:hover {
+  background: #ffffff;
+  color: #3498db;
+}
+
+/* === HALAMAN PEMBELIAN === */
+.beli-page-header {
+  background: #ffffff;
+  color: #2c3e50;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.beli-page-header h1 {
+  font-size: 1.5rem;
+}
+
+.beli-page-header nav a {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 50px;
+  border: 1px solid #3498db;
+  transition: all 0.3s ease;
+  margin-left: 10px;
+}
+
+.beli-page-header nav a:hover {
+  background: #3498db;
+  color: #ffffff;
+}
+
+.beli-page {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+}
+
+.beli-page form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .beli-page form {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+  }
+
+  .beli-page form label:first-child,
+  .beli-page form input:first-of-type,
+  .beli-page form fieldset,
+  .beli-page .premi-output,
+  .beli-page .btn {
+    grid-column: 1 / -1;
+  }
+}
+
+.beli-page label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #495057;
+  margin-bottom: -10px;
+}
+
+.beli-page input[type="text"],
+.beli-page input[type="date"],
+.beli-page input[type="number"],
+.beli-page input[type="file"],
+.beli-page select {
+  font-family: "Poppins", sans-serif;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ced4da;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.beli-page input:focus,
+.beli-page select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+  outline: none;
+}
+
+.beli-page fieldset {
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.beli-page fieldset legend {
+  font-weight: 600;
+  color: #2c3e50;
+  padding: 0 10px;
+  margin-left: 10px;
+}
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.upload-item label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.premi-output {
+  margin-top: 15px;
+  padding: 15px;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #27ae60;
+  background-color: #e9f7ef;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px dashed #27ae60;
+}
+
+.beli-page .btn {
+  width: 100%;
+  padding: 14px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.beli-page .btn:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+/* === HALAMAN CHECKOUT === */
+body.checkout-body {
+  background-color: #f8f9fa;
+  background-image: radial-gradient(
+      circle at 10% 20%,
+      rgba(52, 152, 219, 0.05),
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 90%,
+      rgba(44, 62, 80, 0.05),
+      transparent 50%
+    );
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.checkout-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+}
+
+.checkout-container h1 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.checkout-box {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.checkout-box .summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+}
+
+.checkout-box .summary-item strong {
+  color: #495057;
+  font-size: 1rem;
+}
+
+.checkout-box .summary-item span {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #2c3e50;
+}
+
+.payment-options {
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.payment-options p {
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 15px;
+}
+
+.payment-options label {
+  display: block;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-options label:hover {
+  background-color: #f8f9fa;
+  border-color: #3498db;
+}
+
+.payment-options input[type="radio"] {
+  margin-right: 10px;
+  accent-color: #3498db;
+  transform: scale(1.2);
+}
+
+#bayarBtn {
+  width: 100%;
+  padding: 16px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+}
+
+#bayarBtn:hover {
+  background: #219d55;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+}
+
+/* === HALAMAN HISTORI === */
+.history-page-header {
+  background: #ffffff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.history-page-header .logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+.history-page-header .nav-links a {
+  font-weight: 600;
+  color: #495057;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+.history-page-header .nav-links a:hover {
+  color: #3498db;
+}
+
+.history-page-header #logoutBtn {
+  background: #e74c3c;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.history-page-header #logoutBtn:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+.history-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+}
+
+.history-container h1 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.history-table th {
+  background-color: #f8f9fa;
+  color: #495057;
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.history-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+.history-table tr:last-child td {
+  border-bottom: none;
+}
+
+.status-lunas {
+  background-color: #e9f7ef;
+  color: #27ae60;
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-belum {
+  background-color: #fdedec;
+  color: #e74c3c;
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-weight: 600;
+  display: inline-block;
+}

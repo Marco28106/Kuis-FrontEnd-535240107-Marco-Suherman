@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - AsuransiCO</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <img src="logo.png" alt="AsuransiCO Logo" class="logo-img" />
+      <div class="animated-container">
+        <h2 class="header-animated">
+          Silahkan pilih metode pembayaran anda
+        </h2>
+      </div>
+      <nav id="navBar"></nav>
+    </header>
+
+    <main class="checkout-container">
+      <h1>Ringkasan Pembayaran</h1>
+
+      <div class="checkout-box">
+        <div class="summary-item">
+          <strong>Produk:</strong>
+          <span id="produkBayar">Produk Asuransi</span>
+        </div>
+
+        <div class="payment-options">
+          <p>Pilih Metode Pembayaran:</p>
+          <label
+            ><input type="radio" name="payment" value="Transfer Bank" checked />
+            Transfer Bank</label
+          >
+          <label
+            ><input type="radio" name="payment" value="Kartu Kredit" /> Kartu
+            Kredit</label
+          >
+          <label
+            ><input type="radio" name="payment" value="E-Wallet" />
+            E-Wallet</label
+          >
+        </div>
+
+        <div class="premi-info">
+          Total Pembayaran: <span id="premiBayar">Rp 0</span>
+        </div>
+
+        <button id="bayarBtn" class="btn">Bayar Sekarang</button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
